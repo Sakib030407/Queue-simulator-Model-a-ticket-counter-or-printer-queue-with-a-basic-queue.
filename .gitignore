@@ -1,0 +1,16 @@
+
+# Compiled programs
+queue_system
+queue_system.exe
+*.o
+*.obj
+
+# Temporary files
+*.tmp
+
+# IDE settings
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
